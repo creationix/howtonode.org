@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{title}} - How To Node - NodeJS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="/style.css" rel="stylesheet">
+<link href="/print.css" rel="stylesheet" media="print">
+<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="/feed.xml">
+<link href="/favicon.ico" rel="icon" type="image/x-icon">
+<script type="module" src="/site.js"></script>
+</head>
+<body data-kind="article">
+<div id="container">
+  <div id="header">
+    <a href="/"><img class="logo" src="/logo.png" alt="How to Node"><div class="tagline">The zen of coding in node.js</div></a>
+  </div>
+  <div id="main">
+    <div class="article">
+      <h1><a href="{{path}}">{{title}}</a></h1>
+      <p class="byline">By <span class="by" data-author="{{author}}">{{author}}</span>, <time datetime="{{date}}">{{date}}</time></p>
+      <p class="old-node-warning" data-node="{{node}}">HEADS UP! This article was written for an older version of node ({{node}}). More up-to-date information may be available elsewhere.</p>
+      <div class="body">
+{{content}}
+      </div>
+      <hr style="clear:both">
+      <div id="disqus_thread" class="body"></div>
+    </div>
+  </div>
+  <div id="sidebar">
+    <div class="bubble about">
+      <h3>About HowToNode.org</h3>
+      <p>HowToNode.org is a community supported blog created by <a href="http://creationix.com/">Tim Caswell</a>. The purpose of the blog is to teach how to do various tasks in <a href="https://nodejs.org/">node.js</a> as well as teach fundamental concepts that are needed to write effective code.</p>
+      <p>The content for this site is stored in a <a href="https://github.com/creationix/howtonode.org">git repository</a> that anyone can fork, write an article, and send a pull request.</p>
+    </div>
+  </div>
+  <div id="footer">
+    <p>&copy; 2011-2014 Tim Caswell under the MIT license.</p>
+    <p>Content and articles are copyrighted to the individual authors. Design by <a href="https://bengourley.co.uk">Ben Gourley</a>. All code snippets used in the examples are in the public domain.</p>
+    <p>Served by <a href="https://revision.studio/">revision</a> <span id="version"></span></p>
+  </div>
+</div>
+</body>
+</html>

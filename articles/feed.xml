@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>How To Node</title>
+<atom:link href="https://howtonode.org/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://howtonode.org</link>
+<description>How To Node is a blog featuring projects and tutorials relating to the Node.js project.</description>
+<pubDate>Tue, 22 Mar 2016 15:53:58 GMT</pubDate>
+<language>en</language>
+<item>
+<title>Store data with CloudBoost's CloudObjects</title>
+<link>https://howtonode.org/cloudboost-cloudobjects</link>
+<comments>https://howtonode.org/cloudboost-cloudobjects#disqus_thread</comments>
+<pubDate>Tue, 22 Mar 2016 15:53:58 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/cloudboost-cloudobjects</guid>
+<dc:creator>Nawaz Dhandala</dc:creator>
+<description>&lt;p&gt;CloudBoost is a Database Service with storage, search and real-time capabilities. Think of CloudBoost as Parse + Firebase + Algolia all combined into one. CloudBoost has SDK's in multiple platforms which helps you build web, mobile and IoT apps without dealing with the backend and database infrastructure.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Turbo Charge your NodeJS app with Cache</title>
+<link>https://howtonode.org/cloudboost-cache</link>
+<comments>https://howtonode.org/cloudboost-cache#disqus_thread</comments>
+<pubDate>Tue, 24 Nov 2015 15:53:58 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/cloudboost-cache</guid>
+<dc:creator>Nawaz Dhandala</dc:creator>
+<description>&lt;p&gt;Caching is great for your apps because it helps you to access data much faster when compared to the database. On the downside, querying is limited and it is very expensive (money-wise) because all the data is on the memory (which is expensive) instead of being on a disk. It is recommended that you use cache only for frequently accessed data.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Node.js For Beginners. Deploy Your Blog to Heroku</title>
+<link>https://howtonode.org/deploy-blog-to-heroku</link>
+<comments>https://howtonode.org/deploy-blog-to-heroku#disqus_thread</comments>
+<pubDate>Fri, 17 Apr 2015 10:53:35 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/deploy-blog-to-heroku</guid>
+<dc:creator>Lenny Witman</dc:creator>
+<description>&lt;p&gt;Error pages are not what typically appear on your screen when you're surfing the web, but when it happens it's so annoying! To see how servers work from within, we will build a simple web server by ourselves. We will use Node.js as a server part technology for that task. Then we'll use Heroku cloud application platform to turn this local server into a world wide server.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Solving Coding Challenges with Streams</title>
+<link>https://howtonode.org/coding-challenges-with-streams</link>
+<comments>https://howtonode.org/coding-challenges-with-streams#disqus_thread</comments>
+<pubDate>Sun, 22 Jun 2014 23:33:52 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/coding-challenges-with-streams</guid>
+<dc:creator>Chad Wyszynski</dc:creator>
+<description>&lt;p&gt;My first experience using Node.js for a programming challenge was agonizing. I devised a viable solution, but I couldn’t figure out an effective way to parse the input. The format was painfully simple: text piped via stdin. No problem, right? I burned over half my time on what should have been a minor detail, and I ended up with a fragile, zip-tie and duct tape hack that still makes me shudder.&lt;/p&gt;
+&lt;p&gt;The experience inspired me to find an idiomatic approach to programming challenges. After working through more problems, I arrived at a pattern I hope others will find useful.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Mocking Dependencies using [rewire]</title>
+<link>https://howtonode.org/mocking-private-dependencies-using-rewire</link>
+<comments>https://howtonode.org/mocking-private-dependencies-using-rewire#disqus_thread</comments>
+<pubDate>Tue, 18 Feb 2014 07:05:41 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/mocking-private-dependencies-using-rewire</guid>
+<dc:creator>Caroline BDA</dc:creator>
+<description>&lt;p&gt;Despite all my efforts to try to encapsulate some of my code into my modules, I was always founding myself exposing too much just for unit testing purpose. And even thought, it was often very complex to mock out some of the external libraries I was using.
+That was before I found the &lt;a href="https://npmjs.org/package/rewire/"&gt;rewire&lt;/a&gt; library.
+As they say, it only: &amp;quot;adds a special setter and getter to modules so you can modify their behaviour for better unit testing&amp;quot;.&lt;/p&gt;
+&lt;p&gt;This is all you need!&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Generators vs Fibers</title>
+<link>https://howtonode.org/generators-vs-fibers</link>
+<comments>https://howtonode.org/generators-vs-fibers#disqus_thread</comments>
+<pubDate>Mon, 02 Sep 2013 22:08:56 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/generators-vs-fibers</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Both ES6 generators and &lt;a href="https://github.com/laverdet/node-fibers"&gt;node-fibers&lt;/a&gt; can be used to block a coroutine while waiting on some I/O without blocking the entire process.&lt;/p&gt;
+&lt;p&gt;This means that you can wait for an I/O result within your code but still have the performance benefits of the single-threaded,  non-blocking I/O model you all know and love.&lt;/p&gt;
+&lt;p&gt;Both can do this for arbitrarily deep call stacks. The main difference between the capabilities of the two is how explicit the syntax is.  It's the classic battle between wanting to be safe while wanting to be flexible.&lt;/p&gt;
+&lt;hr /&gt;
+</description>
+</item>
+<item>
+<title>Simplifying Chores with Grunt</title>
+<link>https://howtonode.org/simplifying-chores-with-grunt</link>
+<comments>https://howtonode.org/simplifying-chores-with-grunt#disqus_thread</comments>
+<pubDate>Mon, 05 Aug 2013 13:54:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/simplifying-chores-with-grunt</guid>
+<dc:creator>Swapnil Mishra</dc:creator>
+<description>&lt;p&gt;Often in various stages of development we perform repetitive tasks e.g minification, compilation, unit testing, linting and we would definitely want to automate them. But each of these task require different configurations or installations. What if there is a system where in we can easily configure and run these tasks from a single place. Also it would be really nice if it gels well with Node.js system. Meet &lt;a href="http://gruntjs.com"&gt;Grunt&lt;/a&gt; a task runner for simplifying chores. Apart from being simple Grunt ecosystem is huge and it's growing every day with literally hundreds of plugins to choose from.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note that I will be using grunt task/plugin interchangeably which means the same.&lt;/em&gt;&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Daddy, what's a stream?</title>
+<link>https://howtonode.org/streams-explained</link>
+<comments>https://howtonode.org/streams-explained#disqus_thread</comments>
+<pubDate>Sun, 28 Apr 2013 01:33:31 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/streams-explained</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;At dinner tonight, I was discussing that I've been thinking about streams and how to simplify them in JavaScript.  My 7-year-old perked up and asked me:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Daddy, what's a stream?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I explained that a stream is like a line of water along the ground.  If you dig a trench on a hill and fill up the high end using a water hose the water will run down the hill along the trench.  This is one of his favorite hobbies in the back yard, so he understood completely.  I explained that when new water is added to the top, it eventually makes its way to the bottom of the stream.  The end where water comes from is called the &lt;strong&gt;upstream&lt;/strong&gt; and the other end is the &lt;strong&gt;downstream&lt;/strong&gt;.  Gravity pulls water down.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Content Syndication with Node.js</title>
+<link>https://howtonode.org/content-syndication-with-node</link>
+<comments>https://howtonode.org/content-syndication-with-node#disqus_thread</comments>
+<pubDate>Fri, 01 Mar 2013 04:30:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/content-syndication-with-node</guid>
+<dc:creator>Jean-Philippe Monette</dc:creator>
+<description>&lt;p&gt;Web syndication is a must for any Website wishing to share some entries easily to other systems. Better known under their format name like &lt;a href="http://en.wikipedia.org/wiki/RSS_(file_format)"&gt;RSS&lt;/a&gt; or &lt;a href="http://en.wikipedia.org/wiki/Atom_(standard)"&gt;Atom&lt;/a&gt;, they can be quite time consuming to generate without a module handling all their formating. Thanks to the power of Node's package manager &lt;a href="https://npmjs.org/"&gt;NPM&lt;/a&gt;, you can generate yours in no time.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Session-based Authorization with Socket.IO</title>
+<link>https://howtonode.org/socket-io-auth</link>
+<comments>https://howtonode.org/socket-io-auth#disqus_thread</comments>
+<pubDate>Wed, 12 Dec 2012 15:44:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/socket-io-auth</guid>
+<dc:creator>Shahar Kedar</dc:creator>
+<description>&lt;p&gt;Finding a decent article about session based authorization in socket.io is more difficult than one expected. This article will show how you can take advantage of Express session middleware and socket.io authorization middleware to create a very simple authorization mechanism when establishing new socket.io connections.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Make Your Tests Deterministic</title>
+<link>https://howtonode.org/make-your-tests-deterministic</link>
+<comments>https://howtonode.org/make-your-tests-deterministic#disqus_thread</comments>
+<pubDate>Mon, 13 Aug 2012 09:12:01 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/make-your-tests-deterministic</guid>
+<dc:creator>Vojta Jina</dc:creator>
+<description>&lt;p&gt;Non-deterministic issues like &lt;a href="http://en.wikipedia.org/wiki/Race_condition"&gt;race conditions&lt;/a&gt; or &lt;a href="http://en.wikipedia.org/wiki/Deadlock"&gt;thread deadlocks&lt;/a&gt; are very difficult to test, because they are by nature hard to reproduce. Fortunately, in the JavaScript world, we only have a single thread, so we are safe, right? Well, not really because...&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Execution order of callbacks can cause the same race condition issues that plague multi-threaded environments.&lt;/strong&gt;&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Sending e-mails with Node and NodeMailer</title>
+<link>https://howtonode.org/sending-e-mails-with-node-and-nodemailer</link>
+<comments>https://howtonode.org/sending-e-mails-with-node-and-nodemailer#disqus_thread</comments>
+<pubDate>Mon, 18 Jun 2012 16:49:38 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/sending-e-mails-with-node-and-nodemailer</guid>
+<dc:creator>Dumitru Glavan</dc:creator>
+<description>&lt;p&gt;Sending e-mails with &lt;a href="http://nodejs.org/"&gt;NodeJS&lt;/a&gt; is almost a breeze. Almost. First, you have to plug-in the &lt;a href="https://github.com/andris9/Nodemailer"&gt;NodeMailer&lt;/a&gt; module than set up a transport type, load the templates, add attachments and finally send...&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Node.js and MongoDB - Getting started with MongoJS</title>
+<link>https://howtonode.org/node-js-and-mongodb-getting-started-with-mongojs</link>
+<comments>https://howtonode.org/node-js-and-mongodb-getting-started-with-mongojs#disqus_thread</comments>
+<pubDate>Mon, 06 Feb 2012 15:45:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/node-js-and-mongodb-getting-started-with-mongojs</guid>
+<dc:creator>Srirangan</dc:creator>
+<description>&lt;p&gt;It won't be an exaggeration if one claims that in the past few months Node.js and MongoDB have literally taken the 
+software and web industries by storm.&lt;/p&gt;
+&lt;p&gt;Not just bleeding-edge startups but even medium and large enterprises are leveraging these two technologies to deliver 
+a better experience to their users by build more capable, performant and scalable apps.&lt;/p&gt;
+&lt;p&gt;So what is Node.js?&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. 
+Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for 
+data-intensive real-time applications that run across distributed devices.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;..and what is MongoDB?&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;MongoDB is a scalable, high-performance, open source NoSQL database.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;This post will cover the basics and get you started with your Node.js + MongoDB app. Make sure you have Node.js 
+installed and MongoDB setup on your developer machine.&lt;/p&gt;
+&lt;p&gt;Let's verify your Node.js installation and start the MongoDB server:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;$ node -v
+$ mongod
+&lt;/code&gt;&lt;/pre&gt;
+</description>
+</item>
+<item>
+<title>Really simple file uploads with Express</title>
+<link>https://howtonode.org/really-simple-file-uploads</link>
+<comments>https://howtonode.org/really-simple-file-uploads#disqus_thread</comments>
+<pubDate>Sun, 05 Feb 2012 05:30:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/really-simple-file-uploads</guid>
+<dc:creator>Srirangan</dc:creator>
+<description>&lt;p&gt;Few days ago I was working on a fairly typical web application and I faced the challenge of implementing a fairly
+typical web application feature - file uploads. It was the first time I was implementing file uploads with Node (and
+Express) and I did what anyone else would do - I googled it.&lt;/p&gt;
+&lt;p&gt;Unfortunately all the articles / posts out there are either outdated, too complex or plain wrong. So I did the next
+most obvious thing - post a question on the mailing list. As always Mr. Holowaychuk was incredibly quick to respond.
+His answer lead me to do what I should have done in the first place - read the docs.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Understanding process.nextTick()</title>
+<link>https://howtonode.org/understanding-process-next-tick</link>
+<comments>https://howtonode.org/understanding-process-next-tick#disqus_thread</comments>
+<pubDate>Tue, 24 Jan 2012 19:07:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/understanding-process-next-tick</guid>
+<dc:creator>Kishore Nallan</dc:creator>
+<description>&lt;p&gt;I have seen quite a few people being confused about &lt;code&gt;process.nextTick()&lt;/code&gt;. Let's take a look at what &lt;code&gt;process.nextTick()&lt;/code&gt; does, and when to use it.&lt;/p&gt;
+&lt;p&gt;As you might already know, every Node application runs on a single thread. What this means is that &lt;strong&gt;apart from I/O&lt;/strong&gt; - at any time, only one task/event is processed by Node's event loop. You can imagine this event loop to be a queue of callbacks that are processed by Node on every &lt;strong&gt;tick&lt;/strong&gt; of the event loop. So, even if you are running Node on a multi-core machine, you will not get any parallelism in terms of actual processing - all events will be processed only one at a time. This is why Node is a great fit for I/O bound tasks, and definitely not for CPU intensive tasks. For every I/O bound task, you can simply define a callback that will get added to the event queue. The callback will fire when the I/O operation is done, and in the mean time, the application can continue to process other I/O bound requests.&lt;/p&gt;
+&lt;p&gt;Given this model, what &lt;code&gt;process.nextTick()&lt;/code&gt; actually does is defer the execution of an action till the next pass around the event loop. Let's take a simple example. If we had a function &lt;code&gt;foo()&lt;/code&gt; which we wanted to invoke in the next tick, this is how we do it:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;function foo() {
+    console.error('foo');
+}
+
+process.nextTick(foo);
+console.error('bar');
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;If you ran the above snippet, you will notice that &lt;code&gt;bar&lt;/code&gt; will be printed in your console before &lt;code&gt;foo&lt;/code&gt;, as we have delayed the invokation of &lt;code&gt;foo()&lt;/code&gt; till the next tick of the event loop:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;bar
+foo
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;In fact, you can get the same result by using &lt;code&gt;setTimeout()&lt;/code&gt; this way:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;setTimeout(foo, 0);
+console.log('bar');
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;However, &lt;code&gt;process.nextTick()&lt;/code&gt; is not just a simple alias to &lt;code&gt;setTimeout(fn, 0)&lt;/code&gt; - it's &lt;a href="https://gist.github.com/1257394"&gt;far more efficient&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;More precisely, &lt;code&gt;process.nextTick()&lt;/code&gt; defers the function until a completely new stack.  You can call as many functions as you want in the current stack.  The function that called nextTick has to return, as well as its parent, all the way up to the root of the stack.  Then when the event loop is looking for a new event to execute, your &lt;code&gt;nextTick&lt;/code&gt;'ed function will be there in the event queue and execute on a whole new stack.&lt;/p&gt;
+&lt;p&gt;Let's see where we can use &lt;code&gt;process.nextTick()&lt;/code&gt;:&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Testing Private State and Mocking Dependencies</title>
+<link>https://howtonode.org/testing-private-state-and-mocking-deps</link>
+<comments>https://howtonode.org/testing-private-state-and-mocking-deps#disqus_thread</comments>
+<pubDate>Sun, 08 Jan 2012 08:11:06 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/testing-private-state-and-mocking-deps</guid>
+<dc:creator>Vojta Jina</dc:creator>
+<description>&lt;p&gt;During Christmas I've been working on &lt;a href="http://github.com/vojtajina/testacular/"&gt;Testacular&lt;/a&gt; and found some tricks how to make my testing life
+easier. It's nothing special at all, just a simple way &lt;strong&gt;how to access private state of a module&lt;/strong&gt;
+and &lt;strong&gt;how to mock out some dependencies&lt;/strong&gt;. I've found these two techniques pretty usefull, so I
+believe it might help someone else as well...&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Asynchronous Control Flow with Promises</title>
+<link>https://howtonode.org/promises</link>
+<comments>https://howtonode.org/promises#disqus_thread</comments>
+<pubDate>Tue, 20 Dec 2011 15:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/promises</guid>
+<dc:creator>Nathan Stott</dc:creator>
+<description>&lt;p&gt;A Promise is an object that represents the result of an asynchronous function call. Promises are also
+called futures and deferreds in some communities.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Easy HTTP Mock Testing with Nock and node-tap</title>
+<link>https://howtonode.org/http-mock-testing</link>
+<comments>https://howtonode.org/http-mock-testing#disqus_thread</comments>
+<pubDate>Tue, 06 Dec 2011 10:15:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/http-mock-testing</guid>
+<dc:creator>Nuno Job</dc:creator>
+<description>&lt;p&gt;One of my first node.js libraries was &lt;a href="https://github.com/dscape/nano"&gt;nano&lt;/a&gt;: A no fuss CouchDB client based on the super pervasive &lt;a href="https://github.com/mikeal/request"&gt;request&lt;/a&gt;. In foresight that was a good idea, even though there's a ton of clients for CouchDB none of them is as simple as &lt;code&gt;nano&lt;/code&gt;, and the fact that its based on &lt;code&gt;request&lt;/code&gt; is great.&lt;/p&gt;
+&lt;p&gt;When you are writing a HTTP client you need to test with one (or several) HTTP endpoints. I was lazy about it so I choose to point nano to &lt;a href="http://iriscouch.com"&gt;iriscouch&lt;/a&gt; and run the tests on real HTTP requests. This was a problematic but overall ok approach.&lt;/p&gt;
+&lt;p&gt;Then some weeks ago I started automating the tests using &lt;a href="http://travis-ci.org/#!/dscape/nano"&gt;travis&lt;/a&gt;. And builds started to fail. To make this work and fix all the shortcomings of a direct connection to &lt;code&gt;iriscouch&lt;/code&gt;. I needed a HTTP Mocking module.&lt;/p&gt;
+&lt;p&gt;By the way Travis is super cool. You should test all your node.js libraries with it. All you need to do is go to the site, sign in with github and place a &lt;code&gt;.travis.yml&lt;/code&gt; file like this one in the root of your lib:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;  language: &amp;quot;node_js&amp;quot;
+  node_js:
+    - 0.4
+    - 0.6
+&lt;/code&gt;&lt;/pre&gt;
+</description>
+</item>
+<item>
+<title>Managing module dependencies</title>
+<link>https://howtonode.org/managing-module-dependencies</link>
+<comments>https://howtonode.org/managing-module-dependencies#disqus_thread</comments>
+<pubDate>Mon, 05 Dec 2011 16:30:20 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/managing-module-dependencies</guid>
+<dc:creator>Kishore Nallan</dc:creator>
+<description>&lt;p&gt;Following &lt;a href="http://groups.google.com/group/nodejs/browse_thread/thread/9aa563f1fe3b3ff5"&gt;this discussion&lt;/a&gt; on the node.js mailing list about managing module dependencies, I thought it's worth sharing some pointers on that here.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>A Simple Blog with CouchDB, Bogart, and Node.js</title>
+<link>https://howtonode.org/bogart-couchdb</link>
+<comments>https://howtonode.org/bogart-couchdb#disqus_thread</comments>
+<pubDate>Mon, 19 Sep 2011 15:53:58 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/bogart-couchdb</guid>
+<dc:creator>Nathan Stott</dc:creator>
+<description>&lt;p&gt;&lt;em&gt;Update:&lt;/em&gt; By request I have posted a &lt;a href="https://gist.github.com/1232272"&gt;gist of the app.js&lt;/a&gt;
+using &lt;em&gt;MongoDB&lt;/em&gt; instead of &lt;em&gt;CouchDB&lt;/em&gt;.  This gist also serves as a beginning example
+for how to use non-promise-based APIs with bogart.&lt;/p&gt;
+&lt;p&gt;In this article, you will learn how to use Bogart and CouchDB to create a minimal
+blogging engine. The Express with MongoDB article was a huge hit. This article has
+similar goals but shows a different way of using Node.JS.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Fun Putting Node on Mobile Devices</title>
+<link>https://howtonode.org/arm-chroot-fun</link>
+<comments>https://howtonode.org/arm-chroot-fun#disqus_thread</comments>
+<pubDate>Fri, 01 Jul 2011 17:04:02 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/arm-chroot-fun</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;This article will walk you through creating an Ubuntu image that can be chrooted inside a mobile device like the recently released &lt;a href="http://www.hpwebos.com/us/products/pads/touchpad/index.html"&gt;TouchPad&lt;/a&gt;.  Once the Ubuntu environment is setup we'll learn how to compile and install node for fun and/or profit.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>How To Module</title>
+<link>https://howtonode.org/how-to-module</link>
+<comments>https://howtonode.org/how-to-module#disqus_thread</comments>
+<pubDate>Mon, 28 Feb 2011 19:07:42 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/how-to-module</guid>
+<dc:creator>Isaac Z. Schlueter</dc:creator>
+<description>&lt;hr /&gt;
+</description>
+</item>
+<item>
+<title>Realtime Performance Visualizations using Node.js</title>
+<link>https://howtonode.org/heat-tracer</link>
+<comments>https://howtonode.org/heat-tracer#disqus_thread</comments>
+<pubDate>Mon, 21 Feb 2011 19:04:30 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/heat-tracer</guid>
+<dc:creator>Geoff Flarity</dc:creator>
+<description>&lt;p&gt;This article outlines how to create a realtime heatmap of your syscall latency using HTML5, some great node modules, and DTrace. It was inspired by talk that Bryan Cantrill and Brendan Greg gave on Joyent's cool cloud analytics tools. While specific, the code provided could easily be adapted to provide a heatmap of any type of aggregation Dtrace is capable of providing.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Node.js and Redis Pub-Sub</title>
+<link>https://howtonode.org/redis-pubsub</link>
+<comments>https://howtonode.org/redis-pubsub#disqus_thread</comments>
+<pubDate>Thu, 02 Dec 2010 04:36:43 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/redis-pubsub</guid>
+<dc:creator>James R. Bracy</dc:creator>
+<description>&lt;blockquote&gt;
+&lt;p&gt;This is the 7th in a series of posts leading up to &lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;. This post, &lt;a href="http://github.com/waratuman/flight-stream"&gt;cross-posted from GitHub&lt;/a&gt;, was written by &lt;a href="http://github.com/waratuman"&gt;James Bracy&lt;/a&gt;, founder of &lt;a href="http://redistogo.com"&gt;Redis To Go&lt;/a&gt;. &lt;a href="http://redistogo.com"&gt;Redis To Go&lt;/a&gt; is a dead simple solution for managed Redis instances.&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+</item>
+<item>
+<title>Creating safe and composable 'mixins' with traits.js</title>
+<link>https://howtonode.org/traitsjs</link>
+<comments>https://howtonode.org/traitsjs#disqus_thread</comments>
+<pubDate>Wed, 10 Nov 2010 18:33:29 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/traitsjs</guid>
+<dc:creator>Tom Van Cutsem</dc:creator>
+<description>&lt;p&gt;In this article I will introduce &lt;a href="http://traitsjs.github.io/traits.js-website/"&gt;&lt;em&gt;traits.js&lt;/em&gt;&lt;/a&gt;, a small library to define, compose and instantiate traits. Traits are reusable sets of properties and form an alternative to multiple inheritance or mixins.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Learning Javascript with Object Graphs (Part III)</title>
+<link>https://howtonode.org/object-graphs-3</link>
+<comments>https://howtonode.org/object-graphs-3#disqus_thread</comments>
+<pubDate>Tue, 09 Nov 2010 18:00:57 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/object-graphs-3</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Part I of this series explained basic object graphs and visually described references, closures, and basic inheritance in JavaScript.  Part II compared different styles for doing object-oriented programming in JavaScript.  Now in Part III we'll get creative and look as Ruby's object model and compare it to how JavaScript works.  Also I'll show how to implement some Ruby style classes.  JavaScript is a very flexible language and can support about any object model you want with enough understanding and creativity.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Learning Javascript with Object Graphs (Part II)</title>
+<link>https://howtonode.org/object-graphs-2</link>
+<comments>https://howtonode.org/object-graphs-2#disqus_thread</comments>
+<pubDate>Mon, 11 Oct 2010 15:24:25 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/object-graphs-2</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;The first article using graphs to describe JavaScript semantics was so popular that I've decided to try the technique with some more advanced ideas.  In this article I'll explain three common techniques for creating objects.  They are constructor with prototype, pure prototypal, and object factory.&lt;/p&gt;
+&lt;p&gt;My goal is that this will help people understand the strengths and weaknesses of each technique and understand what's really going on.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Learning Javascript with Object Graphs</title>
+<link>https://howtonode.org/object-graphs</link>
+<comments>https://howtonode.org/object-graphs#disqus_thread</comments>
+<pubDate>Thu, 30 Sep 2010 20:48:55 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/object-graphs</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;One of the secrets to being a super effective JavaScript developer is to truly understand the semantics of the language.  This article will explain the basic elemental parts of JavaScript using easy to follow diagrams.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Testing your JavaScript with shoulda.js</title>
+<link>https://howtonode.org/testing-your-javascript</link>
+<comments>https://howtonode.org/testing-your-javascript#disqus_thread</comments>
+<pubDate>Thu, 30 Sep 2010 06:59:28 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/testing-your-javascript</guid>
+<dc:creator>Phil Crosby</dc:creator>
+<description>&lt;p&gt;The last thing you want this weekend is to be introducing bugs at 4:30PM on Sunday as you frantically hack in more functionality. One way to avoid that risk is to write some tests for your critical, stable bits. If you have time this weekend to hack on unit tests in between the red-bull-induced coma and the confused debates about sockets vs. ports (unlikely!), &lt;a href="http://github.com/philc/shoulda.js"&gt;shoulda.js&lt;/a&gt; will help you get up and running very quickly.&lt;/p&gt;
+&lt;p&gt;Shoulda.js is a micro javascript unit testing framework inspired by Thoughtbot's Shoulda for Ruby. It gives you a tight syntax for writing terse, readable unit tests. It weighs in at under 300 lines and makes no assumptions about your javascript environment or libraries.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Capturing Packets in JavaScript with node_pcap</title>
+<link>https://howtonode.org/capturing-packets-in-javascript</link>
+<comments>https://howtonode.org/capturing-packets-in-javascript#disqus_thread</comments>
+<pubDate>Thu, 30 Sep 2010 06:08:34 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/capturing-packets-in-javascript</guid>
+<dc:creator>Matt Ranney</dc:creator>
+<description>&lt;p&gt;OK, I hear you. Capturing packets is hard and best left to kernel hackers, assembly language programmers, and black hat security
+researches. If you just want to make things for the web using node.js, why should you care?&lt;/p&gt;
+&lt;p&gt;Pulling packets off the network can show you what your computers are saying to each other without disrupting the flow of or changing any applications. Packet capture is a fantastic debugging tool that will remove a lot of the mystery from writing and running network programs. The point of &lt;code&gt;node_pcap&lt;/code&gt; is to provide a good HTTP debugging tool and a framework for doing your own network analysis.&lt;/p&gt;
+&lt;p&gt;There are plenty of ways to do packet inspection these days, but none of them let you interact with your network traffic the way that node lets you write network programs: by writing a few event handlers in JavaScript. &lt;code&gt;node_pcap&lt;/code&gt; not only let's you capture and process packets in JavaScript, but since it is built on node.js, data from the packets can be easily routed around to web browsers, databases, or whatever else you can think of.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Intro to Jake - JavaScript build tool for Node.js</title>
+<link>https://howtonode.org/intro-to-jake</link>
+<comments>https://howtonode.org/intro-to-jake#disqus_thread</comments>
+<pubDate>Wed, 29 Sep 2010 07:09:01 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/intro-to-jake</guid>
+<dc:creator>Matthew Eernisse</dc:creator>
+<description>&lt;p&gt;Jake is a JavaScript build program for Node.js, with capabilities similar to GNU Make or Ruby's Rake. If you've ever built projects with Rake, you'll be very at home using Jake&lt;/p&gt;
+&lt;p&gt;Jake has the following features:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Jakefiles are in standard JavaScript syntax&lt;/li&gt;
+&lt;li&gt;Tasks with prerequisites&lt;/li&gt;
+&lt;li&gt;Namespaces for tasks&lt;/li&gt;
+&lt;li&gt;Async execution of tasks&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+</item>
+<item>
+<title>Websockets everywhere with Socket.IO</title>
+<link>https://howtonode.org/websockets-socketio</link>
+<comments>https://howtonode.org/websockets-socketio#disqus_thread</comments>
+<pubDate>Wed, 29 Sep 2010 06:41:39 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/websockets-socketio</guid>
+<dc:creator>Guillermo Rauch</dc:creator>
+<description>&lt;p&gt;If you've stayed on top of the advances in the realtime web for the past few years, you've probably heard of different techniques aimed to reduce the latency (ie: speed) of the message exchange between a client and a server. If you're developing a multiplayer game, a chat application, or showing frequent updates of data like tweets or stock price changes, you probably want to &lt;strong&gt;reverse&lt;/strong&gt; the traditional model of communication. So instead of requesting (polling) data on a specific interval of time, you want the server to send (push) data to the client.&lt;/p&gt;
+&lt;p&gt;Nowadays, terms like &lt;code&gt;long polling&lt;/code&gt;, &lt;code&gt;comet&lt;/code&gt; and &lt;code&gt;WebSocket&lt;/code&gt; come to mind when it comes to developing a realtime web application or widget. But it's not always obvious how they work, their advantages, disadvantages and limitations, or even what percentage of the web browser market share supports them.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://socket.io"&gt;Socket.IO&lt;/a&gt; is a lightweight API that runs on the browser and looks like this:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://howtonode.org/websockets-socketio/socketio-sample.js"&gt;socketio-sample.js&lt;/a&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-js"&gt;var socket = new io.Socket();
+socket.on('connect', function(){
+    // connected!
+});
+socket.on('message', function(msg){
+    // message coming
+});
+socket.send('Hello world!');
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;If you're familiar with &lt;code&gt;WebSocket&lt;/code&gt;, the protocol that aims to simplify bi-directional communication over HTTP once and for all, you'll notice that it looks &lt;strong&gt;very&lt;/strong&gt; similar. The difference is that Socket.IO, under the hood, will enable realtime communication for IE6-9, Firefox 3-4, Safari 3-5, Chrome 3-6, iOS (iPhone and iPad), and other commonplace user agents.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Node.js and MongoDB</title>
+<link>https://howtonode.org/node-and-mongo</link>
+<comments>https://howtonode.org/node-and-mongo#disqus_thread</comments>
+<pubDate>Sun, 12 Sep 2010 00:14:05 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/node-and-mongo</guid>
+<dc:creator>Node Knockout</dc:creator>
+<description>&lt;p&gt;This was the sixth in a series of posts leading up to
+&lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;. This post was
+written by &lt;a href="http://mongodb.org/"&gt;10gen&lt;/a&gt; and &lt;a href="http://blog.mongodb.org/post/812003773/node-js-and-mongodb"&gt;is cross-posted from their blog&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.10gen.com/"&gt;10gen&lt;/a&gt; is the corporate sponsor of &lt;a href="http://www.mongodb.org/"&gt;MongoDB&lt;/a&gt;. MongoDB bridges
+the gap between key-value stores (which are fast and highly
+scalable) and traditional RDBMS systems (which provide rich queries
+and deep functionality).&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>An Introduction to Geddy</title>
+<link>https://howtonode.org/introduction-to-geddy</link>
+<comments>https://howtonode.org/introduction-to-geddy#disqus_thread</comments>
+<pubDate>Sun, 12 Sep 2010 00:02:05 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/introduction-to-geddy</guid>
+<dc:creator>Matthew Eernisse</dc:creator>
+<description>&lt;p&gt;This was the fifth in a series of posts leading up to
+&lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;. This post was
+written by &lt;a href="http://geddyjs.org/"&gt;geddy&lt;/a&gt; author and &lt;a href="http://nodeknockout.com/judging#matthew_eernisse"&gt;Node.js Knockout judge&lt;/a&gt; Matthew
+Eernisse.&lt;/p&gt;
+&lt;p&gt;Geddy is a modular, full-service web framework for Node.js, similar
+to Merb, Rails, Pylons, or Django.&lt;/p&gt;
+&lt;p&gt;Geddy provides a lot of great features:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Flexible, robust router with easy RESTful routing
+&lt;a href="http://wiki.github.com/mde/geddy/using-the-router"&gt;(router docs)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Intelligent content-negotiation &lt;a href="http://wiki.github.com/mde/geddy/content-negotiation"&gt;(content-negotiation docs)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Models and validations&lt;a href="http://wiki.github.com/mde/geddy/models"&gt;(model docs)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Simple, intuitive views with partials support&lt;/li&gt;
+&lt;li&gt;Generator utility for easy creation of apps and scaffolding&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+</item>
+<item>
+<title>Debugging with node-inspector</title>
+<link>https://howtonode.org/debugging-with-node-inspector</link>
+<comments>https://howtonode.org/debugging-with-node-inspector#disqus_thread</comments>
+<pubDate>Sat, 11 Sep 2010 23:42:29 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/debugging-with-node-inspector</guid>
+<dc:creator>Danny Coates</dc:creator>
+<description>&lt;p&gt;This was the fourth in a series of posts leading up
+to &lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to
+use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;. This post was recorded
+by &lt;a href="http://github.com/dannycoates/node-inspector"&gt;node-inspector&lt;/a&gt; author
+and &lt;a href="http://nodeknockout.com/judging#danny_coates"&gt;Node.js Knockout judge&lt;/a&gt; Danny Coates.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Introduction to npm</title>
+<link>https://howtonode.org/introduction-to-npm</link>
+<comments>https://howtonode.org/introduction-to-npm#disqus_thread</comments>
+<pubDate>Sat, 11 Sep 2010 23:05:24 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/introduction-to-npm</guid>
+<dc:creator>Isaac Z. Schlueter</dc:creator>
+<description>&lt;p&gt;This was the third in a series of posts leading up to
+&lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;npm is a &lt;a href="http://nodejs.org/"&gt;NodeJS&lt;/a&gt; package manager. As its name would
+imply, you can use it to install node programs. Also, if you use it
+in development, it makes it easier to specify and link
+dependencies.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Getting Started with Express</title>
+<link>https://howtonode.org/getting-started-with-express</link>
+<comments>https://howtonode.org/getting-started-with-express#disqus_thread</comments>
+<pubDate>Sat, 11 Sep 2010 22:55:36 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/getting-started-with-express</guid>
+<dc:creator>TJ Holowaychuk</dc:creator>
+<description>&lt;p&gt;This was the second in a series of posts leading up to
+&lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;. This post was
+written by guest author and &lt;a href="http://nodeknockout.com/judging#tj_holowaychuk"&gt;Node.js Knockout judge&lt;/a&gt;
+&lt;a href="http://tjholowaychuk.com"&gt;Tj Holowaychuk&lt;/a&gt; and is
+&lt;a href="http://tjholowaychuk.com/post/937557927/getting-started-with-express"&gt;cross-posted on his blog&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;In this short tutorial for &lt;a href="http://nodeknockout.com"&gt;Node Knockout&lt;/a&gt; we will be creating a
+small application using the popular &lt;a href="http://expressjs.com"&gt;Express&lt;/a&gt; framework.&lt;/p&gt;
+&lt;p&gt;Express is a light-weight &lt;a href="http://sinatrarb.com"&gt;Sinatra&lt;/a&gt;-inspired web development
+framework. Express provides several great features such as an
+intuitive view system, robust routing, an executable for generating
+applications and much more.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>How to Install Node.js</title>
+<link>https://howtonode.org/how-to-install-nodejs</link>
+<comments>https://howtonode.org/how-to-install-nodejs#disqus_thread</comments>
+<pubDate>Sat, 11 Sep 2010 22:40:19 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/how-to-install-nodejs</guid>
+<dc:creator>Node Knockout</dc:creator>
+<description>&lt;p&gt;This was the first in a series of posts leading up to
+&lt;a href="http://nodeknockout.com/"&gt;Node.js Knockout&lt;/a&gt; on how to use &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I have been given permission to repost the articles from the contest here (in wheat format) for general consumption.  Expect more to come.&lt;/p&gt;
+&lt;p&gt;In this post we detail how to install node on &lt;a href="#mac"&gt;Mac&lt;/a&gt;, &lt;a href="#ubuntu"&gt;Ubuntu&lt;/a&gt;,
+and &lt;a href="#windows"&gt;Windows&lt;/a&gt;.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Flow Control in npm</title>
+<link>https://howtonode.org/flow-control-in-npm</link>
+<comments>https://howtonode.org/flow-control-in-npm#disqus_thread</comments>
+<pubDate>Wed, 01 Sep 2010 03:29:18 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/flow-control-in-npm</guid>
+<dc:creator>Isaac Z. Schlueter</dc:creator>
+<description>&lt;p&gt;Flow control is a popular subject in NodeJS.  Since most of us learned synchronous object-oriented programming patterns in school, it can be a bit of a shift to really leverage asynchronous functional programming for all it can do.&lt;/p&gt;
+&lt;p&gt;As it turns out, a great way to leverage huge chunks of the node API is to build a package manager.  npm has to do a lot of stuff with the file system, child processes, and HTTP requests to the registry.  Fetching and building packages is a lot of &amp;quot;laundry list&amp;quot; programming.  That is, the algorithms are very simple (fetch this file, put it over there, run that script, etc.), but there's a lot to do, and you've gotta make sure everything gets done right (and in the right order).&lt;/p&gt;
+&lt;p&gt;To keep this from getting out of hand, I've leveraged two fairly low-level patterns that are found throughout the NodeJS API, but which I haven't seen documented anywhere yet, and which I'm calling &amp;quot;the Action/Callback pattern&amp;quot;.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Demystifying events in node.js</title>
+<link>https://howtonode.org/demystifying-events-in-node</link>
+<comments>https://howtonode.org/demystifying-events-in-node#disqus_thread</comments>
+<pubDate>Sat, 07 Aug 2010 17:48:53 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/demystifying-events-in-node</guid>
+<dc:creator>Kenny Shen</dc:creator>
+<description>&lt;p&gt;Ok, here's an important thing to understand when you're working with node.js. There're lots of node objects that emit events, and you can easily find some examples on the documentation. But what's not really clear perhaps is how do you write your own events and listeners. You could get by for a while without this, but then you'll soon reach a wall. So how do you write them? The important friend you need to know first of all is the 'events' module in node.js.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Shoutbox with Grasshopper and CouchDB</title>
+<link>https://howtonode.org/grasshopper-shoutbox</link>
+<comments>https://howtonode.org/grasshopper-shoutbox#disqus_thread</comments>
+<pubDate>Thu, 05 Aug 2010 13:33:56 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/grasshopper-shoutbox</guid>
+<dc:creator>Chandra Sekar S</dc:creator>
+<description>&lt;p&gt;This article demonstrates how a simple shoutbox can be built with &lt;a href="http://github.com/tuxychandru/grasshopper"&gt;Grasshopper&lt;/a&gt; using CouchDB for storing the shouts.  It is inspired by &lt;a href="http://net.tutsplus.com/tutorials/ruby/from-codeigniter-to-ruby-on-rails-a-conversion/"&gt;this article&lt;/a&gt; on Nettuts+. I have included the design artifacts from Dan's post to retain the look and feel of the final result.&lt;/p&gt;
+&lt;p&gt;If do not want to type in the code yourself, look at the &lt;a href="http://github.com/tuxychandru/grasshopper/tree/master/examples/shoutbox/"&gt;complete source code&lt;/a&gt; for this article.  The completed application would look like this.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://howtonode.org/grasshopper-shoutbox/shoutbox.png" style="float: none"&gt;&lt;/img&gt;&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Deploying Node Apps with Spark</title>
+<link>https://howtonode.org/deploying-node-with-spark</link>
+<comments>https://howtonode.org/deploying-node-with-spark#disqus_thread</comments>
+<pubDate>Thu, 22 Jul 2010 20:44:44 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/deploying-node-with-spark</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;This article will go through building a simple RESTful key/value store using &lt;a href="http://senchalabs.github.com/connect/"&gt;Connect&lt;/a&gt;.  Then I'll explain my favorite way to host apps on &lt;a href="http://www.ubuntu.com/server"&gt;Ubuntu Server&lt;/a&gt;.  This will use &lt;a href="http://upstart.ubuntu.com/getting-started.html"&gt;upstart&lt;/a&gt; and &lt;a href="http://github.com/senchalabs/spark"&gt;Spark&lt;/a&gt;.  We'll setup the &lt;a href="http://nodejs.org/"&gt;node.js&lt;/a&gt; environment using the super easy &lt;a href="http://github.com/creationix/ivy"&gt;Ivy&lt;/a&gt; distribution.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Why use "closure"?</title>
+<link>https://howtonode.org/why-use-closure</link>
+<comments>https://howtonode.org/why-use-closure#disqus_thread</comments>
+<pubDate>Wed, 30 Jun 2010 19:15:53 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/why-use-closure</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;One of the greatest features of the JavaScript language is &lt;a href="http://en.wikipedia.org/wiki/Closure_(computer_science)"&gt;closure&lt;/a&gt;.  I've discussed this concept some in the &amp;quot;&lt;a href="https://howtonode.org/what-is-this"&gt;What is This?&lt;/a&gt;&amp;quot; article.  There I was explaining scope and context.  Today I wish to explain about some practical uses of a closure in event based programming as well as compare it to other methods like object orientation to preserve state across event calls.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Just Connect it Already</title>
+<link>https://howtonode.org/connect-it</link>
+<comments>https://howtonode.org/connect-it#disqus_thread</comments>
+<pubDate>Mon, 07 Jun 2010 19:22:52 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/connect-it</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Now that the core APIs of node are really starting to stabilize, I'm moving my attention to helping stabilize the framework scene.  One of the things I found really neat from Ruby was the &lt;a href="http://rack.rubyforge.org/"&gt;Rack&lt;/a&gt; server interface.  It allowed any server that followed the spec to host any app that followed the spec.  Also (and this is the important part for node) is allowed for generic middleware libraries to do common tasks and functions in a very aspect oriented manner.&lt;/p&gt;
+&lt;p&gt;My employer, &lt;a href="http://sencha.com/"&gt;Sencha&lt;/a&gt;, has sponsored &lt;a href="http://github.com/visionmedia"&gt;TJ Holowaychuk&lt;/a&gt; and I to write a middleware system for node called &lt;a href="http://github.com/senchalabs/connect"&gt;Connect&lt;/a&gt; in an effort to foster common development in the node community.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt; This article has been updated to use the new connect middleware API.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Creating Custom Modules</title>
+<link>https://howtonode.org/creating-custom-modules</link>
+<comments>https://howtonode.org/creating-custom-modules#disqus_thread</comments>
+<pubDate>Tue, 18 May 2010 18:37:07 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/creating-custom-modules</guid>
+<dc:creator>Aaron Blohowiak</dc:creator>
+<description>&lt;p&gt;Node implements &lt;a href="http://commonjs.org/specs/modules/1.0/"&gt;CommonJS Modules 1.0&lt;/a&gt;. Node's &lt;a href="http://nodejs.org/api.html#modules-285"&gt;full API doc.&lt;/a&gt; explains their use thoroughly, but can be a bit tricky to get started.&lt;/p&gt;
+&lt;p&gt;This tutorial explains the why and how you can use Node's module system to help structure your application.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Volcano Wheat</title>
+<link>https://howtonode.org/volcano-wheat</link>
+<comments>https://howtonode.org/volcano-wheat#disqus_thread</comments>
+<pubDate>Fri, 16 Apr 2010 18:37:07 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/volcano-wheat</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Announcing the release of a new engine for howtonode.org, &lt;a href="http://github.com/creationix/wheat"&gt;Wheat&lt;/a&gt;!  Also in honor of those stuck in Europe trying to get to &lt;a href="http://jsconf.us/2010/"&gt;jsconf&lt;/a&gt;, the background is a photo of the icelandic volcano.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>The Step of the Conductor</title>
+<link>https://howtonode.org/step-of-conductor</link>
+<comments>https://howtonode.org/step-of-conductor#disqus_thread</comments>
+<pubDate>Mon, 12 Apr 2010 18:27:27 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/step-of-conductor</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;There have been several async management libraries proposed and written.  I'm guilty of at least three of them.  The reason for this proliferation of code is that they're all trying to solve a very real problem with writing non-trivial applications that make heavy use of async callbacks.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Hello Node!</title>
+<link>https://howtonode.org/hello-node</link>
+<comments>https://howtonode.org/hello-node#disqus_thread</comments>
+<pubDate>Mon, 22 Mar 2010 15:55:41 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/hello-node</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;In programming literature it has become the standard to create a hello world program as the first example.  This article will go through a few simple hello world type examples with everything from simple terminal output to an http server that uses an external framework for some semantic sugar.&lt;/p&gt;
+&lt;p&gt;Then we'll shift gears and go through a real example that teaches enough to get you up on your feet writing your own web application using node.JS.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Facebook Connect with Node</title>
+<link>https://howtonode.org/facebook-connect</link>
+<comments>https://howtonode.org/facebook-connect#disqus_thread</comments>
+<pubDate>Thu, 18 Mar 2010 22:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/facebook-connect</guid>
+<dc:creator>Dominiek ter Heide</dc:creator>
+<description>&lt;p&gt;A big part of building a new web application is repurposing common patterns, one such pattern is the ability for users to sign in and out. One way of solving this quickly is by using Facebook Connect.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>What is "this"?</title>
+<link>https://howtonode.org/what-is-this</link>
+<comments>https://howtonode.org/what-is-this#disqus_thread</comments>
+<pubDate>Mon, 08 Mar 2010 18:59:10 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/what-is-this</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Most people that learn JavaScript are coming from a background in another language.  This brings with it a view of how the world works that may be different from how it really works in JavaScript.  For this and other reasons, JavaScript is often misunderstood.  It's not entirely our fault, the language was designed to work like one thing (scheme-like), but look like another (c-like).  This article will describe lexical scope and the &amp;quot;&lt;code&gt;this&lt;/code&gt;&amp;quot; variable and how to control them rather than be controlled by them when in coding JavaScript.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Tasks and Prompts -- Implementing Simple Work Queues</title>
+<link>https://howtonode.org/tasks-and-prompts</link>
+<comments>https://howtonode.org/tasks-and-prompts#disqus_thread</comments>
+<pubDate>Sun, 28 Feb 2010 00:50:22 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/tasks-and-prompts</guid>
+<dc:creator>R. S. Doiel</dc:creator>
+<description>&lt;p&gt;Sometimes all you really need is orderly execution not blocking I/O to get the job done.  Tasks and prompts is a light weight implementation of the work queue design pattern.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Node + Redis = Fun</title>
+<link>https://howtonode.org/node-redis-fun</link>
+<comments>https://howtonode.org/node-redis-fun#disqus_thread</comments>
+<pubDate>Tue, 23 Feb 2010 15:50:20 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/node-redis-fun</guid>
+<dc:creator>Nikhil Marathe</dc:creator>
+<description>&lt;p&gt;node brings asynchronous, evented I/O to the server. Redis gives you a blazing fast database with support for strings, lists and sets. Both Redis and Node.js follow certain patterns, Redis for data-storage, and node for event based programming. I hope to give an introduction to both in this article. By the time we are done, we will have built a &lt;a href="http://en.wikipedia.org/wiki/Pastebin"&gt;Pastebin&lt;/a&gt; service.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>"Do" it fast!</title>
+<link>https://howtonode.org/do-it-fast</link>
+<comments>https://howtonode.org/do-it-fast#disqus_thread</comments>
+<pubDate>Mon, 22 Feb 2010 16:52:08 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/do-it-fast</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;Now with the release of &lt;a href="http://groups.google.com/group/nodejs/browse_thread/thread/e6cc6f04cd0ddf14"&gt;Node v0.1.30&lt;/a&gt; there is even more need for a library like &lt;a href="http://github.com/creationix/do"&gt;Do&lt;/a&gt;.  While working with the node community to decide on the best alternative to node promises, we decided that it's best left to library developers.  So as of this morning, node no longer ships with promises, but uses a simple callback interface for all async functions.&lt;/p&gt;
+&lt;p&gt;I took my async library that I've been developing throughout the Control Flow series and made it into a real library called &lt;a href="http://github.com/creationix/do"&gt;Do&lt;/a&gt;.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>NodeJS for everyday things</title>
+<link>https://howtonode.org/node-for-everyday-things</link>
+<comments>https://howtonode.org/node-for-everyday-things#disqus_thread</comments>
+<pubDate>Fri, 19 Feb 2010 22:20:20 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/node-for-everyday-things</guid>
+<dc:creator>R. S. Doiel</dc:creator>
+<description>&lt;p&gt;Everyday things:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Those little programs you write quickly to get something done like counting pages in a text document.&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+</item>
+<item>
+<title>Blog rolling with mongoDB, express and Node.js</title>
+<link>https://howtonode.org/express-mongodb</link>
+<comments>https://howtonode.org/express-mongodb#disqus_thread</comments>
+<pubDate>Thu, 18 Feb 2010 21:28:42 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/express-mongodb</guid>
+<dc:creator>Ciaran Jessup</dc:creator>
+<description>&lt;blockquote&gt;
+&lt;p&gt;Article and Code updated by &lt;a href="http://loarabia.tumblr.com"&gt;loarabia (Larry Olson)&lt;/a&gt;.
+Article and Code updated by Toby Clemson&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In this article I hope to take you through the steps required to get a fully-functional (albeit feature-light) persistent blogging system running on top of &lt;a href="http://nodejs.org"&gt;node&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The technology stack that we'll be using will be &lt;a href="http://nodejs.org"&gt;node&lt;/a&gt; + &lt;a href="http://github.com/visionmedia/express"&gt;express&lt;/a&gt; + &lt;a href="http://www.mongodb.org"&gt;mongoDB&lt;/a&gt; all of which are exciting, fast and highly scalable. You'll also get to use &lt;a href="http://jade-lang.com/"&gt;jade&lt;/a&gt; and &lt;a href="http://learnboost.github.com/stylus/"&gt;stylus&lt;/a&gt; for driving the templated views and styling! We will be using &lt;a href="http://npmjs.org/"&gt;npm&lt;/a&gt; to ease the package management and installation issues.&lt;/p&gt;
+&lt;p&gt;This article will be fairly in-depth so you may want to get yourself a rather large mug of whatever beverage you prefer before you settle down :)&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Control Flow in Node Part III</title>
+<link>https://howtonode.org/control-flow-part-iii</link>
+<comments>https://howtonode.org/control-flow-part-iii#disqus_thread</comments>
+<pubDate>Mon, 15 Feb 2010 15:21:11 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/control-flow-part-iii</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;While working on my quest to make async programming easier, or at least bearable, I discovered that often in programming you work with a set of data and want to do things on all the items in that set at once.&lt;/p&gt;
+&lt;p&gt;This article will explain a way to do async &lt;code&gt;filter&lt;/code&gt; and &lt;code&gt;map&lt;/code&gt; functions where the callback to &lt;code&gt;map&lt;/code&gt; or &lt;code&gt;filter&lt;/code&gt; is an async operation itself.  I will compare the simple task of reading all the files in a directory into memory in both sync and async style programming.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt; This article has been heavily updated to use callbacks and new node APIs.  See the past revisions in the panel to the right for the original Promise/Continuable based article.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Prototypal Inheritance</title>
+<link>https://howtonode.org/prototypical-inheritance</link>
+<comments>https://howtonode.org/prototypical-inheritance#disqus_thread</comments>
+<pubDate>Tue, 09 Feb 2010 19:44:09 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/prototypical-inheritance</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;In almost all modern programming languages we use the concept of Object Oriented Programming (OOP) to help manage the complexity of today's software.  The biggest challenge in modern software is in fact managing the complexity of it.&lt;/p&gt;
+&lt;p&gt;Most languages do this with a variant OOP called Classical OOP.  This is the one you see in Java, C#, C++, PHP, Ruby, and Python.  It has the idea that classes should be separate from instances.  Classes hold behavior and instances hold data.&lt;/p&gt;
+&lt;p&gt;While this is a great abstraction, I would like to experiment with other ideas.  Prototypal inheritance gets rid of the distinction between class and instance, between constructor and method.  It's just objects with inherited and local properties.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Using HAML templates in JavaScript</title>
+<link>https://howtonode.org/haml-for-javascript</link>
+<comments>https://howtonode.org/haml-for-javascript#disqus_thread</comments>
+<pubDate>Sun, 07 Feb 2010 05:06:39 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/haml-for-javascript</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;One of my favorite libraries when I was doing &lt;a href="http://ruby-lang.org/"&gt;ruby&lt;/a&gt; development was the HTML templating language &lt;a href="http://haml-lang.com/"&gt;HAML&lt;/a&gt;.  For those of you who haven't yet been enlightened, it's an alternate syntax for XML that results in a &lt;strong&gt;lot&lt;/strong&gt; less code to write the same thing.&lt;/p&gt;
+&lt;p&gt;When I switched to primarily JavaScript, I missed HAML so much I wrote two ports of it.  One is called &lt;a href="http://github.com/creationix/jquery-haml"&gt;jquery-haml&lt;/a&gt;.  It's a dom-building library with some really advanced DOM integration tricks.  The other is &lt;a href="http://github.com/creationix/haml-js"&gt;haml-js&lt;/a&gt;.  It's a text-to-text compiler that translates HAML code to HTML, perfect for node based websites.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt; This article was left as is mostly, current development resides in &lt;a href="http://jade-lang.com"&gt;jade&lt;/a&gt; and &lt;a href="http://github.com/creationix/grain"&gt;grain&lt;/a&gt;.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Deploying Node.js With Upstart and Monit</title>
+<link>https://howtonode.org/deploying-node-upstart-monit</link>
+<comments>https://howtonode.org/deploying-node-upstart-monit#disqus_thread</comments>
+<pubDate>Fri, 05 Feb 2010 21:03:12 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/deploying-node-upstart-monit</guid>
+<dc:creator>Tim Smart</dc:creator>
+<description>&lt;p&gt;&lt;strong&gt;So you like Node.js? You want to deploy it?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;If I heard two &amp;quot;Yes&amp;quot;'s, then you are in the some boat as me, and being in that boat feels really really vulnerable. Like the kind of vulnerable you would feel if you were trapped in a cage with lions. And here is why:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;If Node.js decides to crash, you are screwed.&lt;/li&gt;
+&lt;li&gt;If the above isn't enough for you, then you may need to reconsider.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There are two well-known technologies that can save us from this mess, and you'd better believe we're going to use them!&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Control Flow in Node Part II</title>
+<link>https://howtonode.org/control-flow-part-ii</link>
+<comments>https://howtonode.org/control-flow-part-ii#disqus_thread</comments>
+<pubDate>Thu, 04 Feb 2010 08:24:35 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/control-flow-part-ii</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;I had so much fun writing the last article on control flow, that I decided to play around with the feedback I received.  One thing in particular I want to talk about is the good work &lt;a href="http://inimino.org/~inimino/blog/fileio_first_release"&gt;inimino&lt;/a&gt; is doing.&lt;/p&gt;
+&lt;p&gt;Node has two constructs that are used currently to handle async return values, namely callbacks and event emitters.  You can read all about those on the &lt;a href="http://nodejs.org/"&gt;nodejs.org&lt;/a&gt; website.  I'm going to talk about these and another way to manage asynchronous return values and streaming events.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt; Promises were removed from node a while back, this article has been updated to show callbacks instead of promises.  For promises see &lt;a href="http://github.com/kriszyp/node-promise"&gt;node-promise&lt;/a&gt;.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Control Flow in Node</title>
+<link>https://howtonode.org/control-flow</link>
+<comments>https://howtonode.org/control-flow#disqus_thread</comments>
+<pubDate>Wed, 03 Feb 2010 06:34:10 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/control-flow</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;One of the unique aspects of programming in an async framework like node is the ability to decide between which function will run in serial and which will run in parallel.  While there are no built-in methods for managing this in node, I'll discuss some of the tricks I came up with while writing the node-blog engine that generates this site.&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Welcome to HowToNode.org</title>
+<link>https://howtonode.org/welcome</link>
+<comments>https://howtonode.org/welcome#disqus_thread</comments>
+<pubDate>Tue, 02 Feb 2010 16:16:51 GMT</pubDate>
+<guid isPermaLink="true">https://howtonode.org/welcome</guid>
+<dc:creator>Tim Caswell</dc:creator>
+<description>&lt;p&gt;&lt;strong&gt;How To Node&lt;/strong&gt; is a blog featuring projects and tutorials relating to the Node.js project.&lt;/p&gt;
+&lt;p&gt;This article will describe how the blog works.  Teach a few node concepts and describe how to contribute new articles for others to enjoy.&lt;/p&gt;
+</description>
+</item>
+</channel>
+</rss>
