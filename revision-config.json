@@ -1,1 +1,1 @@
-{ "root": "articles" }
+{ "root": "articles", "sql": "db" }

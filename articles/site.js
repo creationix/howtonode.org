@@ -239,20 +239,71 @@ async function articlePage() {
   comments(name);
 }
 
-/** Disqus, with the threads the articles had at howtonode.org, loaded once the reader is near the end. */
-function comments(name) {
-  window.disqus_config = function () {
-    this.page.url = `http://howtonode.org/${name}`;
+/**
+ * Comments, kept in the site's own database at revision (db/actions), written
+ * by people signed in there. The threads the articles had at Disqus are a
+ * button away, and load nothing of Disqus's until it's pressed.
+ */
+async function comments(name) {
+  const box = $("#comments");
+  const old = el("button", { className: "old-comments", textContent: "Show the comments from before 2026, at Disqus" });
+  old.onclick = () => {
+    window.disqus_config = function () {
+      this.page.url = `http://howtonode.org/${name}`;
+    };
+    const said = () => $("#disqus_thread").append(el("p", { textContent: "Disqus couldn't be reached from here." }));
+    document.head.append(el("script", { src: "https://howtonodeorg.disqus.com/embed.js", async: true, onerror: said }));
+    old.remove();
   };
-  new IntersectionObserver(
-    (entries, observer) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return;
-      observer.disconnect();
-      const said = () => $("#disqus_thread").append(el("p", { textContent: "The comments, which are kept by Disqus, couldn't be loaded here." }));
-      document.head.append(el("script", { src: "https://howtonodeorg.disqus.com/embed.js", async: true, onerror: said }));
-    },
-    { rootMargin: "800px" },
-  ).observe($("#disqus_thread"));
+  $("#disqus_thread").before(old);
+
+  let api;
+  try {
+    api = await import("/_revision/sql.js");
+  } catch {
+    return box.remove(); // opened from a plain copy, without revision
+  }
+  const list = el("div", { className: "comment-list" });
+  const none = el("p", { className: "none", textContent: "No comments yet." });
+  const problem = el("p", { className: "problem" });
+  const show = (comment) => {
+    const item = el(
+      "div",
+      { className: "comment" },
+      comment.picture && el("img", { src: comment.picture, alt: "" }),
+      el("b", { textContent: comment.name }),
+      el("time", { dateTime: comment.created, textContent: longDate(comment.created) }),
+      el("p", { textContent: comment.body }),
+    );
+    if (comment.mine) {
+      const remove = el("button", { className: "remove", textContent: "Delete" });
+      remove.onclick = () => api.sql("delete-comment", { id: comment.id }).then(() => item.remove(), fail);
+      item.append(remove);
+    }
+    list.append(item);
+    none.hidden = true;
+  };
+  const fail = (error) => {
+    problem.textContent = error.refused ? error.message : "That didn't work just now. Try again in a moment.";
+  };
+  box.append(list, none, problem);
+  api.sql("comments", { article: name }).then((rows) => rows.forEach(show), fail);
+
+  const who = await api.user().catch(() => null);
+  if (!who) return box.append(el("button", { textContent: "Sign in to comment", onclick: () => api.signIn() }));
+  const text = el("textarea", { rows: 5, maxLength: 5000, placeholder: "Add a comment" });
+  const post = el("button", { textContent: "Post comment" });
+  post.onclick = async () => {
+    if (!text.value.trim()) return;
+    post.disabled = true;
+    problem.textContent = "";
+    await api.sql("add-comment", { article: name, body: text.value }).then(([comment]) => {
+      show(comment);
+      text.value = "";
+    }, fail);
+    post.disabled = false;
+  };
+  box.append(text, post, el("span", { className: "signed-in" }, `Signed in as ${who.name}. `, el("a", { href: "#comments", textContent: "Sign out", onclick: () => api.signOut() })));
 }
 
 async function authorPage() {

@@ -579,3 +579,20 @@ pre code { color: #f8f7f2; line-height: 1.4; tab-size: 2; }
   #container { margin: 70px 3% 30px; }
   #header .tagline { display: none; }
 }
+
+/* ---- Comments ---- */
+.comments { padding: 0 20px 10px; }
+.article .comments h2 { padding: 10px 0; }
+.article .comments p { margin: 6px 0 0; }
+.comment { position: relative; padding: 12px 0 12px 42px; border-top: 1px dashed #ddd; }
+.comment img { position: absolute; left: 0; top: 14px; width: 30px; height: 30px; border-radius: 2px; }
+.comment time { color: #999; font-size: 12px; margin-left: 8px; }
+.comment p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment .remove { position: absolute; right: 0; top: 10px; }
+.comments textarea { display: block; width: 100%; box-sizing: border-box; margin: 12px 0 8px; padding: 8px; font: inherit; border: 1px solid #ccc; border-radius: 3px; }
+.comments button, .old-comments { font: inherit; font-size: 12px; padding: 5px 10px; border: 1px solid #0054a6; border-radius: 3px; background: #0054a6; color: #fff; cursor: pointer; }
+.comments .remove, .old-comments { background: none; color: #0054a6; border-color: #ccc; }
+.old-comments { margin: 0 20px 20px; }
+.comments .signed-in { margin-left: 10px; color: #999; font-size: 12px; }
+.comments .problem { color: #b0203f; }
+.comments .none { color: #999; }
